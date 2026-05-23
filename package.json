@@ -1,0 +1,14 @@
+{
+  "name": "detectlocalip",
+  "version": "1.0.0",
+  "description": "Detect and notify admin group with new IP",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "chaloemphol",
+  "license": "ISC",
+  "dependencies": {
+    "line-notify-nodejs": "^1.0.1"
+  }
+}
